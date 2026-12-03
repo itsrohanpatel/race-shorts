@@ -1,0 +1,252 @@
+{
+  "slug": "tractor-vs-hypercar",
+  "title": "The Tractor That Beat a Hypercar",
+  "targetDurationSec": 60.0,
+  "bpm": 132.0,
+  "silenceDropBeforeBeat": "pivot",
+  "silenceDropSec": 0.32,
+  "abruptEndingWord": "how",
+  "voices": {
+    "narrator": {
+      "voice": "en-US-GuyNeural",
+      "rate": "+24%",
+      "pitch": "+0Hz"
+    },
+    "rival": {
+      "voice": "en-US-SteffanNeural",
+      "rate": "+24%",
+      "pitch": "+6Hz"
+    }
+  },
+  "segments": [
+    {
+      "id": "hook",
+      "beat": "hook",
+      "speaker": "narrator",
+      "gapBefore": 0.18,
+      "text": "He showed up to a million-dollar Grand Prix in a tiny farm tractor."
+    },
+    {
+      "id": "setup",
+      "beat": "setup",
+      "speaker": "narrator",
+      "gapBefore": 0.20,
+      "text": "Twenty carbon-fiber supercars sat revving on the starting grid, engineered for two hundred miles an hour. And tucked dead last sat a quiet mechanic in forty horsepower of stubborn steel, staring up at a fifty-foot stunt loop."
+    },
+    {
+      "id": "rival_intro",
+      "beat": "mocker",
+      "speaker": "narrator",
+      "gapBefore": 0.22,
+      "text": "The defending champion leaned out of his futuristic hypercar and laughed."
+    },
+    {
+      "id": "rival_quote1",
+      "beat": "mocker",
+      "speaker": "rival",
+      "gapBefore": 0.10,
+      "text": "Hey buddy, the cornfield is three miles back!"
+    },
+    {
+      "id": "rival_outro",
+      "beat": "mocker",
+      "speaker": "narrator",
+      "gapBefore": 0.14,
+      "text": "The mechanic didn't blink. He just cranked his wrench and bolted giant grooved treads onto every wheel."
+    },
+    {
+      "id": "esc_1",
+      "beat": "escalation",
+      "speaker": "narrator",
+      "gapBefore": 0.22,
+      "text": "Lights went green, and the hypercar vanished in a blur, leaving the tractor coughing in purple tire smoke."
+    },
+    {
+      "id": "esc_2",
+      "beat": "escalation",
+      "speaker": "narrator",
+      "gapBefore": 0.18,
+      "text": "On lap one, the champion clipped a stray banana peel, smashed four orange cones, and caught crazy air off the timber ramp."
+    },
+    {
+      "id": "esc_3a",
+      "beat": "escalation",
+      "speaker": "narrator",
+      "gapBefore": 0.18,
+      "text": "Still grinning, he hit ninety percent nitro and rocketed straight up the striped toy loop, yelling,"
+    },
+    {
+      "id": "esc_3b",
+      "beat": "escalation",
+      "speaker": "rival",
+      "rate": "+25%",
+      "pitch": "+8Hz",
+      "gapBefore": 0.08,
+      "text": "Watch and learn, Grandpa!"
+    },
+    {
+      "id": "pivot",
+      "beat": "pivot",
+      "speaker": "narrator",
+      "gapBefore": 0.34,
+      "text": "You see, swinging a heavy bucket on a string only works when the ride stays smooth. The moment slick racing tires hit one ridge upside down, they lose friction and drop like bricks."
+    },
+    {
+      "id": "payoff",
+      "beat": "payoff",
+      "speaker": "narrator",
+      "gapBefore": 0.26,
+      "text": "At the loop's peak, the hypercar's slicks lost downforce, raining bumpers and doors across the asphalt. Meanwhile, the tractor's chunky treads bit into every wooden stripe, chugging smoothly under the checkered finish gate while the champion dangled upside down, asking himself how"
+    }
+  ],
+  "sfxCues": [
+    {
+      "type": "beep",
+      "atSec": 0.03,
+      "freq": 523.25,
+      "dur": 0.10,
+      "gain": 0.45
+    },
+    {
+      "type": "engine_rev",
+      "word": "supercars",
+      "afterSec": 2.0,
+      "offsetSec": -0.08,
+      "dur": 1.5,
+      "fStart": 90.0,
+      "fEnd": 240.0,
+      "gain": 0.40,
+      "pan": -0.25
+    },
+    {
+      "type": "engine_rev",
+      "word": "laughed",
+      "afterSec": 10.0,
+      "offsetSec": 0.05,
+      "dur": 0.8,
+      "fStart": 120.0,
+      "fEnd": 290.0,
+      "gain": 0.35,
+      "pan": 0.30
+    },
+    {
+      "type": "wrench_ratchet",
+      "word": "wrench",
+      "afterSec": 14.0,
+      "offsetSec": -0.05,
+      "clicks": 4,
+      "gain": 0.65,
+      "pan": -0.20
+    },
+    {
+      "type": "beep",
+      "word": "lights",
+      "afterSec": 18.0,
+      "offsetSec": -0.35,
+      "freq": 440.0,
+      "dur": 0.10,
+      "gain": 0.42
+    },
+    {
+      "type": "beep",
+      "word": "lights",
+      "afterSec": 18.0,
+      "offsetSec": -0.06,
+      "freq": 880.0,
+      "dur": 0.22,
+      "gain": 0.58
+    },
+    {
+      "type": "whoosh",
+      "word": "vanished",
+      "afterSec": 19.0,
+      "offsetSec": -0.08,
+      "dur": 0.55,
+      "gain": 0.72,
+      "pan": 0.25
+    },
+    {
+      "type": "banana_slip",
+      "word": "banana",
+      "afterSec": 24.0,
+      "offsetSec": -0.06,
+      "dur": 0.42,
+      "gain": 0.62,
+      "pan": 0.15
+    },
+    {
+      "type": "cone_hits",
+      "word": "cones",
+      "afterSec": 25.0,
+      "offsetSec": -0.15,
+      "count": 3,
+      "gain": 0.68,
+      "pan": -0.10
+    },
+    {
+      "type": "boing_launch",
+      "word": "ramp",
+      "afterSec": 26.0,
+      "offsetSec": -0.12,
+      "dur": 0.60,
+      "gain": 0.65,
+      "pan": 0.0
+    },
+    {
+      "type": "riser_until_beat",
+      "word": "nitro",
+      "afterSec": 30.0,
+      "offsetSec": -0.05,
+      "untilBeat": "pivot",
+      "stopBeforeSec": 0.30,
+      "gain": 0.48,
+      "pan": 0.0
+    },
+    {
+      "type": "beep",
+      "word": "you",
+      "afterSec": 36.0,
+      "offsetSec": -0.03,
+      "freq": 130.81,
+      "dur": 0.28,
+      "gain": 0.48
+    },
+    {
+      "type": "tire_screech",
+      "word": "friction",
+      "afterSec": 41.0,
+      "offsetSec": -0.08,
+      "dur": 0.80,
+      "gain": 0.58,
+      "pan": 0.25
+    },
+    {
+      "type": "crash_debris",
+      "word": "raining",
+      "afterSec": 46.0,
+      "offsetSec": -0.10,
+      "dur": 1.65,
+      "gain": 0.72,
+      "pan": 0.20
+    },
+    {
+      "type": "tractor_chug",
+      "word": "chugging",
+      "afterSec": 49.0,
+      "offsetSec": -0.15,
+      "dur": 2.40,
+      "rateHz": 9.5,
+      "gain": 0.50,
+      "pan": -0.20
+    },
+    {
+      "type": "crowd_cheer_fanfare",
+      "word": "finish",
+      "afterSec": 51.0,
+      "offsetSec": -0.15,
+      "dur": 3.00,
+      "gain": 0.65,
+      "pan": 0.0
+    }
+  ]
+}

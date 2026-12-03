@@ -1,0 +1,12 @@
+node_modules/
+out/
+.remotion/
+public/models/
+public/audio/
+public/episodes/
+__pycache__/
+*.pyc
+.env*
+*.log
+tmp/
+temp/
